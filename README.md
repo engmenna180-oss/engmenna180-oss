@@ -1,4 +1,4 @@
-<div align="center">
+Contribution calendar<div align="center">
   <img src="coding-vibes-orbit.gif" width="720" alt="Menna coding at her desk with a glowing light traveling around the picture" />
 </div>
 
@@ -71,6 +71,11 @@ Explore sales, customers, products, profit, orders, and returns in an interactiv
 
 
 
+#### 🛒 Superstore Power BI Dashboard
+Explore sales, profit, products, customers, regions, categories, and payment modes in this interactive Power BI report.
+
+[Open the repository](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard)
+
 ### 🟣 Contribution calendar · last year
 
 <p align="center">
@@ -84,7 +89,7 @@ Explore sales, customers, products, profit, orders, and returns in an interactiv
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=engmenna180-oss&hide_border=true&ring=bc8cff&fire=ff7b72&currStreakLabel=79c0ff&background=0d1117&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
 </p>
 
----
+
 
 <p align="center">Thanks for stopping by ✨</p>
 
