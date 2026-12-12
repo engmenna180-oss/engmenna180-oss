@@ -87,3 +87,9 @@ Explore sales, customers, products, profit, orders, and returns in an interactiv
 ---
 
 <p align="center">Thanks for stopping by ✨</p>
+
+
+#### 🛒 Superstore Power BI Dashboard
+Explore sales, profit, products, customers, regions, categories, and payment modes in this interactive Power BI report.
+
+[Open the repository](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard)
