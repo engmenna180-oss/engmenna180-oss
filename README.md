@@ -81,6 +81,11 @@ Explore customer churn by year and month, compare normal and churned customers, 
 
 [Open the repository](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard)
 
+#### 🚘 BMW Car Sales Dashboard
+Power BI dashboard for exploring BMW model sales, price, mileage, fuel type, transmission, color, region, and sales classification.
+
+[Open the repository](https://github.com/engmenna180-oss/bmw-car-sales-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/bmw-car-sales-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/bmw-car-sales-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/bmw-car-sales-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/bmw-car-sales-dashboard)
+
 ---
 
 ### 🟣 Contribution calendar · last year
