@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="coding-vibes.gif" width="720" alt="Menna coding at her desk with a soft animated glow" />
+  <img src="coding-vibes-v2.gif" width="720" alt="Menna coding at her desk with animated purple and blue light trails" />
 </div>
 
 <h1 align="center">Hi, I'm Menna 👋</h1>
@@ -9,9 +9,7 @@
   Faculty of Computer and Artificial Intelligence · University of Sadat City
 </p>
 
-<p align="center">
-  Curious about turning data into clear insights, and exploring how AI and robotics can solve real problems.
-</p>
+<p align="center">Curious about turning data into clear insights, and exploring how AI and robotics can solve real problems.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=engmenna180-oss&style=for-the-badge&color=8b5cf6" alt="Profile views" />
@@ -49,10 +47,6 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=engmenna180-oss&show_icons=true&hide_border=true&title_color=bc8cff&icon_color=79c0ff&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=engmenna180-oss&hide_border=true&ring=bc8cff&fire=ff7b72&currStreakLabel=79c0ff&background=0d1117&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=engmenna180-oss&bg_color=0d1117&color=c9d1d9&line=bc8cff&point=79c0ff&area=true&hide_border=true" alt="GitHub contribution graph" />
 </p>
 
 ---
