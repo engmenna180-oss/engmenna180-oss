@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
+  <img src="coding-vibes.gif" width="720" alt="Menna coding at her desk with a soft animated glow" />
+</div>
 
-<!--
-**engmenna180-oss/engmenna180-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Menna 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Data Analyst · Computer Science & Artificial Intelligence Student</b><br>
+  Faculty of Computer and Artificial Intelligence · University of Sadat City
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Curious about turning data into clear insights, and exploring how AI and robotics can solve real problems.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=engmenna180-oss&style=for-the-badge&color=8b5cf6" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Analytics-7c3aed?style=for-the-badge" alt="Focus: Data Analytics" />
+  <img src="https://img.shields.io/badge/Interests-AI%20%26%20Robotics-2563eb?style=for-the-badge" alt="Interests: AI and Robotics" />
+</p>
+
+---
+
+### ✨ A little about me
+
+- 📊 I’m a **Data Analyst** who enjoys finding the story behind the data.
+- 🎓 I study **Computer Science and Artificial Intelligence** at the **University of Sadat City**.
+- 🤖 I’m interested in **AI, robotics, and data visualization**.
+- 🌱 I’m building my skills through hands-on projects and continuous learning.
+
+### 🧰 Languages & tools
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
+</p>
+
+### 📈 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=engmenna180-oss&show_icons=true&hide_border=true&title_color=bc8cff&icon_color=79c0ff&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=engmenna180-oss&hide_border=true&ring=bc8cff&fire=ff7b72&currStreakLabel=79c0ff&background=0d1117&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=engmenna180-oss&bg_color=0d1117&color=c9d1d9&line=bc8cff&point=79c0ff&area=true&hide_border=true" alt="GitHub contribution graph" />
+</p>
+
+---
+
+<p align="center">Thanks for stopping by ✨</p>
