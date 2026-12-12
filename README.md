@@ -71,6 +71,11 @@ Explore sales, profit, products, customers, regions, categories, and payment mod
 
 [Open the repository](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard)
 
+#### 🛒 Superstore Sales & Profit Dashboard
+Explore sales, profit, and order quantities by product, region, customer segment, and state, with city and payment-mode filters.
+
+[Open the repository](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard)
+
 ---
 
 ### 🟣 Contribution calendar · last year
