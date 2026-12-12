@@ -61,6 +61,12 @@ Analyze sales and profit across products, categories, and regions, with the sour
 
 [Open the repository](https://github.com/engmenna180-oss/superstore-sales-analysis) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-analysis) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-analysis)
 
+
+#### 🚴 Adventure Works Sales Dashboard
+Explore sales, customers, products, profit, orders, and returns in an interactive Power BI report.
+
+[Open the repository](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/adventure-works-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/adventure-works-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard)
+
 ---
 
 
