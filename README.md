@@ -44,47 +44,11 @@
 
 ### 📊 Data Analysis Projects
 
-A quick way to explore my Power BI work. Each project links to its own repository, with live **Stars** and **Forks** counts.
+I’ve organized all **8 data analytics projects** in one portfolio page. Each project has its own repository with its dashboard previews, files, and overview.
 
-#### 👥 HR Workforce Dashboard
-Workforce overview built in Power BI, with a dashboard preview and project notes.
-
-[Open the repository](https://github.com/engmenna180-oss/hr-workforce-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/hr-workforce-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/hr-workforce-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/hr-workforce-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/hr-workforce-dashboard)
-
-#### 📉 HR Analytics & Attrition
-Explore HR metrics and employee attrition patterns in a dedicated Power BI project.
-
-[Open the repository](https://github.com/engmenna180-oss/hr-analytics-attrition) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/hr-analytics-attrition?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/hr-analytics-attrition) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/hr-analytics-attrition?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/hr-analytics-attrition)
-
-#### 🛍️ Superstore Sales Analysis
-Analyze sales and profit across products, categories, and regions, with the source dataset and dashboard files.
-
-[Open the repository](https://github.com/engmenna180-oss/superstore-sales-analysis) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-analysis) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-analysis)
-
-#### 🚴 Adventure Works Sales Dashboard
-Explore sales, customers, products, profit, orders, and returns in an interactive Power BI report.
-
-[Open the repository](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/adventure-works-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/adventure-works-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard)
-
-#### 🛒 Superstore Power BI Dashboard
-Explore sales, profit, products, customers, regions, categories, and payment modes in this interactive Power BI report.
-
-[Open the repository](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-power-bi-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-power-bi-dashboard)
-
-#### 🛒 Superstore Sales & Profit Dashboard
-Explore sales, profit, and order quantities by product, region, customer segment, and state, with city and payment-mode filters.
-
-[Open the repository](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard)
-
-#### 🔄 Customer Churn Analysis Dashboard
-Explore customer churn by year and month, compare normal and churned customers, and review last-purchase timing by quarter.
-
-[Open the repository](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard)
-
-#### 🚘 BMW Car Sales Dashboard
-Power BI dashboard for exploring BMW model sales, price, mileage, fuel type, transmission, color, region, and sales classification.
-
-[Open the repository](https://github.com/engmenna180-oss/bmw-car-sales-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/bmw-car-sales-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/bmw-car-sales-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/bmw-car-sales-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/bmw-car-sales-dashboard)
+<p align="center">
+  <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/Explore%20All%208%20Projects-Open%20Portfolio-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore all eight data analysis projects" /></a>
+</p>
 
 ---
 
