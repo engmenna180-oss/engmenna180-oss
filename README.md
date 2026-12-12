@@ -42,6 +42,29 @@
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
 </p>
 
+### 📊 Data Analysis Projects
+
+A quick way to explore my Power BI work. Each project links to its own repository, with live **Stars** and **Forks** counts.
+
+#### 👥 HR Workforce Dashboard
+Workforce overview built in Power BI, with a dashboard preview and project notes.
+
+[Open the repository](https://github.com/engmenna180-oss/hr-workforce-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/hr-workforce-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/hr-workforce-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/hr-workforce-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/hr-workforce-dashboard)
+
+#### 📉 HR Analytics & Attrition
+Explore HR metrics and employee attrition patterns in a dedicated Power BI project.
+
+[Open the repository](https://github.com/engmenna180-oss/hr-analytics-attrition) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/hr-analytics-attrition?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/hr-analytics-attrition) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/hr-analytics-attrition?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/hr-analytics-attrition)
+
+#### 🛍️ Superstore Sales Analysis
+Analyze sales and profit across products, categories, and regions, with the source dataset and dashboard files.
+
+[Open the repository](https://github.com/engmenna180-oss/superstore-sales-analysis) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-analysis) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-analysis?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-analysis)
+
+---
+
+
+
 ### 🟣 Contribution calendar · last year
 
 <p align="center">
