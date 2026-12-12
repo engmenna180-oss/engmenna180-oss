@@ -76,6 +76,11 @@ Explore sales, profit, and order quantities by product, region, customer segment
 
 [Open the repository](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/superstore-sales-profit-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/superstore-sales-profit-dashboard)
 
+#### 🔄 Customer Churn Analysis Dashboard
+Explore customer churn by year and month, compare normal and churned customers, and review last-purchase timing by quarter.
+
+[Open the repository](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) · [![Stars](https://img.shields.io/github/stars/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Stars)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) [![Forks](https://img.shields.io/github/forks/engmenna180-oss/customer-churn-analysis-dashboard?style=for-the-badge&label=Forks)](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard)
+
 ---
 
 ### 🟣 Contribution calendar · last year
