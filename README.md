@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="coding-vibes-v2.gif" width="720" alt="Menna coding at her desk with animated purple and blue light trails" />
+  <img src="coding-vibes-orbit.gif" width="720" alt="Menna coding at her desk with a glowing light traveling around the picture" />
 </div>
 
 <h1 align="center">Hi, I'm Menna 👋</h1>
@@ -40,6 +40,12 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
+</p>
+
+### 🟣 Contribution calendar · last year
+
+<p align="center">
+  <img src="activity-heatmap.gif" alt="Animated yearly GitHub contribution calendar. Active days glow as the scan moves across the year." />
 </p>
 
 ### 📈 GitHub activity
