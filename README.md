@@ -6,6 +6,8 @@
   <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/OPEN%20ALL%2014%20DATA%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open all 14 data analysis projects" /></a>
 
   <a href="https://github.com/engmenna180-oss/engmenna180-oss/raw/refs/heads/main/Menna-Abdelnasser-Junior-Data-Analyst-CV.pdf"><img src="https://img.shields.io/badge/DOWNLOAD%20MY%20CV-One%20Page%20PDF-65439A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Menna Abdelnasser’s one-page CV" /></a>
+  <br>
+  <a href="https://engmenna180-oss.github.io/menna-portfolio-site/"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-Live%20Website-1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Menna’s portfolio website" /></a>
   <br><br>
   <img src="coding-vibes-orbit.gif" width="720" alt="Menna coding at her desk with a glowing light traveling around the picture" />
 </div>
