@@ -44,10 +44,10 @@
 
 ### 📊 Data Analysis Projects
 
-I’ve organized all **12 data analytics projects** in one portfolio page. Each project has its own repository with its dashboard previews, files, and overview.
+I’ve organized all **13 data analytics projects** in one portfolio page. Each project has its own repository with its dashboard previews, files, and overview.
 
 <p align="center">
-  <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/Explore%20All%2012%20Projects-Open%20Portfolio-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore all twelve data analysis projects" /></a>
+  <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/Explore%20All%2013%20Projects-Open%20Portfolio-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore all thirteen data analysis projects" /></a>
 </p>
 
 ---
