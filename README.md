@@ -3,7 +3,7 @@
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=850&color=C8A2FF&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I%27m+Menna+%E2%9C%A8;Data+Analyst+%7C+AI+%26+Robotics+Enthusiast;Computer+Science+%26+Artificial+Intelligence+Student;University+of+Sadat+City" alt="Purple typing animation introducing Menna and her interests" />
   <br>
-  <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/OPEN%20ALL%2014%20DATA%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open all 14 data analysis projects" /></a>
+  <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/OPEN%20ALL%2014%20DATA%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open all 15 data analysis projects" /></a>
 
   <a href="https://github.com/engmenna180-oss/engmenna180-oss/raw/refs/heads/main/Menna-Abdelnasser-Junior-Data-Analyst-CV.pdf"><img src="https://img.shields.io/badge/DOWNLOAD%20MY%20CV-One%20Page%20PDF-65439A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Menna Abdelnasser’s one-page CV" /></a>
   <br>
@@ -21,13 +21,6 @@
 </p>
 
 ---
-
-### 📂 Browse all data analysis projects
-
-All 14 projects are organized together in the portfolio folder.
-
-<p align="center"><a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/OPEN%20THE%20PROJECT%20FOLDER-View%20all%2014%20projects-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Browse all 14 data analysis projects" /></a></p>
-
 ---
 
 ### ✨ A little about me
@@ -58,7 +51,7 @@ All 14 projects are organized together in the portfolio folder.
 
 ### 📊 Data Analysis Projects
 
-I’ve organized all **14 data analytics projects** in one portfolio page. Each project has its own repository with its dashboard previews, files, and overview.
+I’ve organized all **15 data analytics projects** in one portfolio page. Each project has its own repository with its dashboard previews, files, and overview.
 
 <p align="center">
   <a href="https://github.com/engmenna180-oss/data-analysis-portfolio"><img src="https://img.shields.io/badge/Explore%20All%2014%20Projects-Open%20Portfolio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all fourteen data analysis projects" /></a>
