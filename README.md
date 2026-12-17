@@ -1,5 +1,9 @@
 
 <div align="center">
+  <a href="https://engmenna180-oss.github.io/menna-portfolio-site/"><img src="https://img.shields.io/badge/🚀%20OPEN%20MY%20PORTFOLIO-LIVE%20WEBSITE-1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Menna Abdelnasser's portfolio website" /></a>
+</div>
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:4C1D95,100:BC8CFF&height=190&section=header&text=MENNA&fontSize=66&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=DATA%20ANALYST%20%E2%80%A2%20COMPUTER%20SCIENCE%20AND%20AI&descAlignY=61&descSize=17" width="100%" alt="Animated purple neon banner for Menna, Data Analyst and Computer Science and AI student" />
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=850&color=C8A2FF&center=true&vCenter=true&width=850&height=55&lines=Hi%2C+I%27m+Menna+%E2%9C%A8;Data+Analyst+%7C+AI+%26+Robotics+Enthusiast;Computer+Science+%26+Artificial+Intelligence+Student;University+of+Sadat+City" alt="Purple typing animation introducing Menna and her interests" />
