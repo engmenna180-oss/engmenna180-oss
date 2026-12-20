@@ -1,6 +1,6 @@
 
 <div align="center">
-  <a href="https://engmenna180-oss.github.io/menna-portfolio-site/"><img src="https://img.shields.io/badge/🚀%20OPEN%20MY%20PORTFOLIO-LIVE%20WEBSITE-1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Menna Abdelnasser's portfolio website" /></a>
+  
 </div>
 
 <div align="center">
